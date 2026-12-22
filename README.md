@@ -110,10 +110,10 @@ Open a Pull Request.
 ### 📧 Contact & Support
 
 For any queries, reach out to:
-👤 Praphool Rathore
-📩 Email: praphoolrathore2003@gmail.com
-🔗 LinkedIn: [Connect with me](www.linkedin.com/in/praphool-rathore-b67ba82a8)
-🌍 GitHub: [Project Repository](https://github.com/praphoolrathore/face_recognition_system)
+👤 Harsh Vardhan Sharma
+📩 Email: harshvardhans809@gmail.com
+🔗 LinkedIn: [Connect with me](https://www.linkedin.com/in/harshvardhan-sharma-246919297)
+🌍 GitHub: [Project Repository](https://github.com/Harsh64041/face_recognition_system)
 
 
 
